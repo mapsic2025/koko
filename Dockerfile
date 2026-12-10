@@ -1,4 +1,4 @@
-FROM jumpserver/koko-base:20261116_080019 AS stage-build
+FROM registry.cn-hangzhou.aliyuncs.com/mapsic/koko-base:20261116_080019 AS stage-build
 WORKDIR /opt/koko
 ARG TARGETARCH
 
@@ -37,7 +37,9 @@ ARG DEPENDENCIES="                    \
         less                          \
         openssl                       \
         xz-utils                      \
-        ca-certificates"
+        ca-certificates               \
+        curl                          \
+        vim-tiny"
 
 ARG APT_MIRROR=http://deb.debian.org
 
